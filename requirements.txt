@@ -1,11 +1,2 @@
-httpx
-requests
-PySocks
-urllib3
-aiohttp
-google-play-scraper
-pycryptodome
-protobuf==7.36.2
-protobuf-decoder
-Flask
-gunicorn
+Flask>=3.0,<4.0
+gunicorn>=22,<24
