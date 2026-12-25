@@ -7,3 +7,5 @@ google-play-scraper
 pycryptodome
 protobuf==7.36.2
 protobuf-decoder
+Flask
+gunicorn
