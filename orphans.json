@@ -1,0 +1,37 @@
+[
+  {
+    "uid": "8592786226",
+    "password": "ANURAGrsJMEPlOy9",
+    "region": "IND",
+    "reason": "stage=create_one stopped",
+    "ts": "2026-12-20 11:50:33"
+  },
+  {
+    "uid": "8592786247",
+    "password": "ANURAGFxn0K89f7f",
+    "region": "IND",
+    "reason": "stage=create_one stopped",
+    "ts": "2026-12-20 11:50:33"
+  },
+  {
+    "uid": "8592786263",
+    "password": "ANURAGqkCCuXcp41",
+    "region": "IND",
+    "reason": "stage=create_one stopped",
+    "ts": "2026-12-20 11:50:34"
+  },
+  {
+    "uid": "8592917304",
+    "password": "ANURAGTVdtD9pJw3",
+    "region": "IND",
+    "reason": "stage=create_one stopped",
+    "ts": "2026-12-20 12:20:23"
+  },
+  {
+    "uid": "8592917320",
+    "password": "ANURAG53nLEp0z5T",
+    "region": "IND",
+    "reason": "stage=create_one stopped",
+    "ts": "2026-12-20 12:20:23"
+  }
+]
